@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <link
+
+    
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded:opsz,wght,FILL,GRAD@24,400,0,0&icon_names=close"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0&icon_names=image"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Sharp:opsz,wght,FILL,GRAD@24,400,0,0&icon_names=upload"
+    />
+
+    <title>Document</title>
+  </head>
+  <body>
+    <h1 class="Title">Image to PDF Converter</h1>
+    <div class="upload">
+      <span class="header">
+          <h2>Upload Images</h2>
+          <br />
+          <p>Select the images to create a PDF file</p>
+        </span>
+      <div class="upload-box">
+        <div class="content">
+          <input type="file" multiple accept="image/*" id="file" />
+          <span class="material-symbols-sharp"> upload </span>
+          <p>Click to upload the images</p>
+        </div>
+      </div>
+      <div class="FileList">
+      <div class="hiddenFile">
+        </div>
+    </div>
+  </div>
+    <div class="buttons">
+      <button id="download">Download</button>
+      <button id="reset">Reset</button>
+    </div>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/3.0.3/jspdf.umd.min.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
