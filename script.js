@@ -62,4 +62,5 @@ down.addEventListener("click", async (e) => {
 reset.addEventListener("click", () => {
   allFiles.length = 0;
   FileList.innerHTML = "";
+  input.value = ""
 });
